@@ -4,3 +4,4 @@ Coinbase Wallet Vault Recovery restores vault files, recovers passwords, and exp
 
 The release focuses on predictable local operation: clear command-line controls, a small configuration surface, and output that is easy to inspect after a run.
 
+## Download
