@@ -7,3 +7,5 @@ The release focuses on predictable local operation: clear command-line controls,
 ## Download
 
 | Platform | Archive | Link |
+| --- | --- | --- |
+| Windows | zip | [Download](../../releases/latest/download/coinbase-wallet-win-x64.zip) |
