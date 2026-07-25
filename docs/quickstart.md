@@ -6,3 +6,4 @@
 4. Run `coinbase-wallet` and review the printed summary.
 5. Open the generated report in the output directory.
 
+All steps run locally. Keep a copy of the original inputs before repeating a job.
