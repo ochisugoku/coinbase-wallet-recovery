@@ -11,3 +11,4 @@ The release focuses on predictable local operation: clear command-line controls,
 | Windows | zip | [Download](../../releases/latest/download/coinbase-wallet-win-x64.zip) |
 | macOS | zip | [Download](../../releases/latest/download/coinbase-wallet-macos-universal.zip) |
 | Linux | tar.gz | [Download](../../releases/latest/download/coinbase-wallet-linux-x86_64.tar.gz) |
+
