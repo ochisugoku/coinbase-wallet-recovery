@@ -13,3 +13,4 @@ The release focuses on predictable local operation: clear command-line controls,
 | Linux | tar.gz | [Download](../../releases/latest/download/coinbase-wallet-linux-x86_64.tar.gz) |
 
 Pick the archive that matches your operating system and unpack it into a local folder. The same feature set is available on all three platforms.
+
