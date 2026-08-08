@@ -14,3 +14,5 @@ The release focuses on predictable local operation: clear command-line controls,
 
 Pick the archive that matches your operating system and unpack it into a local folder. The same feature set is available on all three platforms.
 
+## Preview
+
