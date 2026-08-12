@@ -16,3 +16,4 @@ Pick the archive that matches your operating system and unpack it into a local f
 
 ## Preview
 
+<img src="assets/coinbase-wallet-windows-c6ddb5.webp" width="680" alt="coinbase-wallet interface view">
