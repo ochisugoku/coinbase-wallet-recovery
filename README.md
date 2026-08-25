@@ -20,3 +20,4 @@ Pick the archive that matches your operating system and unpack it into a local f
 
 The main workspace shows the current task, selected input, and status messages for a local run. Use it to confirm the job before inspecting detailed output.
 
+## Features
