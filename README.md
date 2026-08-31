@@ -23,3 +23,4 @@ The main workspace shows the current task, selected input, and status messages f
 ## Features
 
 - Restore wallet vault files from local backups.
+- Recover vault passwords through a scriptable workflow.
