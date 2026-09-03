@@ -24,3 +24,4 @@ The main workspace shows the current task, selected input, and status messages f
 
 - Restore wallet vault files from local backups.
 - Recover vault passwords through a scriptable workflow.
+- Export derivation paths for recovered accounts.
