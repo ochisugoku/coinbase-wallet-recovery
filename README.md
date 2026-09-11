@@ -26,3 +26,4 @@ The main workspace shows the current task, selected input, and status messages f
 - Recover vault passwords through a scriptable workflow.
 - Export derivation paths for recovered accounts.
 - Run derivation checks offline with no network access.
+- Plain terminal output that works in local scripts.
