@@ -27,3 +27,4 @@ The main workspace shows the current task, selected input, and status messages f
 - Export derivation paths for recovered accounts.
 - Run derivation checks offline with no network access.
 - Plain terminal output that works in local scripts.
+- Offline-safe defaults with no hidden network dependency.
