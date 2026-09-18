@@ -30,3 +30,4 @@ The main workspace shows the current task, selected input, and status messages f
 - Offline-safe defaults with no hidden network dependency.
 - Local configuration keeps each run reproducible.
 - Readable summaries support quick verification.
+- The same binary is available across desktop platforms.
