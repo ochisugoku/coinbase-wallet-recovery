@@ -33,3 +33,4 @@ The main workspace shows the current task, selected input, and status messages f
 - The same binary is available across desktop platforms.
 
 ## Getting Started
+
