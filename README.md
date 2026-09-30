@@ -34,3 +34,5 @@ The main workspace shows the current task, selected input, and status messages f
 
 ## Getting Started
 
+1. Download and extract the archive for your platform.
+2. Open a terminal in the extracted folder.
