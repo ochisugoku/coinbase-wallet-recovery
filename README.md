@@ -38,3 +38,4 @@ The main workspace shows the current task, selected input, and status messages f
 2. Open a terminal in the extracted folder.
 3. Launch `coinbase-wallet` with your local input or configuration path.
 4. Review the status summary and saved output.
+5. Consult [docs/quickstart.md](docs/quickstart.md) for a longer example.
