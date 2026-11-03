@@ -45,3 +45,4 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 ## Screenshots
 
 | Input | Result |
+| --- | --- |
