@@ -46,3 +46,4 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 
 | Input | Result |
 | --- | --- |
+| <img src="assets/coinbase-wallet-linux-0cd0f0.png" width="330" alt="coinbase-wallet execution preview"> | <img src="assets/coinbase-wallet-macos-97a287.png" width="330" alt="coinbase-wallet execution preview"> |
