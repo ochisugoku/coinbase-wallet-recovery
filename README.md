@@ -50,3 +50,4 @@ A typical run stays inside the selected working directory. Keep inputs and outpu
 | <img src="assets/coinbase-wallet-view1-71e3ee.webp" width="330" alt="coinbase-wallet console log"> |  |
 
 The gallery shows the remaining platform views and the result screen produced by a completed run.
+
