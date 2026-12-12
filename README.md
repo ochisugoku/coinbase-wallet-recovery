@@ -54,3 +54,4 @@ The gallery shows the remaining platform views and the result screen produced by
 ## Limitations
 
 - Reads only local vault files and backup archives.
+- Password recovery depends on the configured search space.
