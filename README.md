@@ -55,3 +55,5 @@ The gallery shows the remaining platform views and the result screen produced by
 
 - Reads only local vault files and backup archives.
 - Password recovery depends on the configured search space.
+- Keep an original copy of every vault before restoring.
+- Inputs and outputs stay on the local machine.
